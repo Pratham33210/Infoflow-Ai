@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+langchain>=0.1.16
+langchain-community>=0.0.34
+chromadb>=0.4.24
+sentence-transformers>=2.6.1
+pymupdf>=1.24.0
+docx2txt>=0.8
+requests>=2.31.0

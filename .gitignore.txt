@@ -1,0 +1,17 @@
+# Vector DB files (auto-generated)
+faiss_db/
+chroma_db/
+*.faiss
+*.pkl
+*.pyc
+
+# Uploaded documents (private)
+uploaded_docs/
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Sensitive files
+users.json
