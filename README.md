@@ -1,4 +1,4 @@
-# 🚀 InfoFlow AI — Hackathon Setup Guide
+# 🚀 InfoFlow AI 
 
 ## What You're Running
 - **LLM:** Mistral (via Ollama — 100% free, runs locally)
@@ -121,7 +121,7 @@ infoflow-ai/
 
 ---
 
-## 🏆 Key Points to Explain at Hackathon
+## RAG's ,LLm's etc
 
 - **RAG vs plain LLM:** Plain LLMs hallucinate. RAG grounds answers in YOUR documents.
 - **No API costs:** Everything runs locally — no OpenAI bills.
