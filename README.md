@@ -1,4 +1,4 @@
-# 🚀 InfoFlow AI 
+#  InfoFlow AI 
 
 ## What You're Running
 - **LLM:** Mistral (via Ollama — 100% free, runs locally)
@@ -8,7 +8,7 @@
 
 ---
 
-## ✅ Step 1 — Install Ollama
+## Step 1 — Install Ollama
 
 ### Windows:
 Download from → https://ollama.com/download
@@ -25,13 +25,13 @@ curl -fsSL https://ollama.com/install.sh | sh
 
 ---
 
-## ✅ Step 2 — Pull the LLM Model
+##  Step 2 — Pull the LLM Model
 
 Open a terminal and run:
 ```bash
 ollama pull mistral
 ```
-> ⏳ This downloads ~4GB. Do this TONIGHT before the hackathon!
+ This downloads ~4GB. Do this TONIGHT before the hackathon!
 
 Then start Ollama:
 ```bash
@@ -41,7 +41,7 @@ ollama serve
 
 ---
 
-## ✅ Step 3 — Set Up the Project
+##  Step 3 — Set Up the Project
 
 ```bash
 # Go to project folder
@@ -59,11 +59,11 @@ source venv/bin/activate
 # Install dependencies
 pip install -r requirements.txt
 ```
-> ⏳ First install takes ~5 minutes (downloading sentence-transformers etc.)
+>  First install takes ~5 minutes (downloading sentence-transformers etc.)
 
 ---
 
-## ✅ Step 4 — Run the App
+##  Step 4 — Run the App
 
 ```bash
 streamlit run app.py
@@ -73,11 +73,11 @@ Open your browser at: **http://localhost:8501**
 
 ---
 
-## 🎯 Demo Flow for Hackathon
+##  Demo Flow for Hackathon
 
 1. Open the app → show the clean dark UI
 2. Upload 1-2 PDF/DOCX files via sidebar (HR policy, IT guide, etc.)
-3. Click **"⚡ Ingest Documents"** — watch the chunk count update
+3. Click **" Ingest Documents"** — watch the chunk count update
 4. Ask natural language questions:
    - *"What is the leave policy?"*
    - *"How do I raise an IT ticket?"*
@@ -97,7 +97,7 @@ Open your browser at: **http://localhost:8501**
 
 ---
 
-## 💡 Optional: Switch to a Different Model
+##  Optional: Switch to a Different Model
 
 Edit `rag_pipeline.py` line:
 ```python
@@ -107,7 +107,7 @@ Then pull it: `ollama pull llama3`
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 infoflow-ai/
